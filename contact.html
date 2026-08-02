@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Ikono Local Government Area">
+    <title>Contact Us | Ikono LGA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="topbar">
+            <div class="container flex justify-between align-center">
+                <div class="topbar-info flex align-center">
+                    <span><i class="fas fa-phone-alt"></i> +234 800 IKONO LGA</span>
+                    <span><i class="fas fa-envelope"></i> info@ikono.gov.ng</span>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container flex justify-between align-center">
+                <a href="index.html" class="brand">
+                    <div class="brand-logo"><i class="fas fa-shield-alt text-secondary"></i></div>
+                    <div class="brand-text">
+                        <span class="brand-title">Ikono LGA</span>
+                        <span class="brand-subtitle">Akwa Ibom State</span>
+                    </div>
+                </a>
+                
+                <div class="mobile-menu-btn"><span></span><span></span><span></span></div>
+                
+                <ul class="nav-links flex align-center">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="eservices.html">E-Services</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="transparency.html">Transparency</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header" style="background-image: linear-gradient(rgba(15,42,86,0.8), rgba(15,42,86,0.9)), url('assets/images/63fff442-ea0a-4de0-be82-b282fc0cd03d.jpg'); background-size: cover; background-position: center;">
+            <div class="container">
+                <h1 class="animate-slide-up">Contact Us</h1>
+                <p class="text-secondary animate-slide-up delay-200">We Would Love To Hear From You</p>
+            </div>
+        </div>
+
+        <section class="section pt-0">
+            <div class="container">
+                
+                <div class="grid grid-cols-2 gap-xl reveal">
+                    <!-- Contact Form -->
+                    <div class="card p-md shadow-lg" style="border-top: 5px solid var(--color-primary);">
+                        <h3 class="mb-sm text-primary">Send a Message</h3>
+                        <p class="text-muted mb-md">Fill out the form below to submit your inquiries, reports or feedback.</p>
+                        
+                        <div id="form-alert" style="display:none; padding:15px; margin-bottom:20px; border-radius:4px; font-weight:bold;"></div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label class="form-label" for="fullname">Full Name *</label>
+                                <input type="text" id="fullname" class="form-control" placeholder="e.g. John Doe">
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.85rem; display: none;">Please provide a valid name.</span>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-sm form-group mb-sm">
+                                <div>
+                                    <label class="form-label" for="email">Email Address *</label>
+                                    <input type="email" id="email" class="form-control" placeholder="name@example.com">
+                                    <span class="error-msg" style="color: #e74c3c; font-size: 0.85rem; display: none;">Please provide a valid email.</span>
+                                </div>
+                                <div>
+                                    <label class="form-label" for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" class="form-control" placeholder="e.g. 08012345678">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="subject">Subject *</label>
+                                <select id="subject" class="form-control" style="appearance: auto;">
+                                    <option value="">Select a Subject...</option>
+                                    <option value="inquiry">General Inquiry</option>
+                                    <option value="report">Report an Issue</option>
+                                    <option value="feedback">Feedback / Suggestion</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.85rem; display: none;">Please select a subject.</span>
+                            </div>
+
+                            <div class="form-group mb-md">
+                                <label class="form-label" for="message">Your Message *</label>
+                                <textarea id="message" class="form-control" placeholder="Write your message here..."></textarea>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.85rem; display: none;">Message cannot be empty.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg ripple" style="width: 100%;">
+                                <i class="fas fa-paper-plane mr-xs"></i> Submit Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Details & Map -->
+                    <div>
+                        <div class="card bg-alt mb-md border-left-secondary">
+                            <h3 class="mb-sm text-primary">Contact Information</h3>
+                            <ul class="text-muted" style="list-style: none;">
+                                <li class="flex align-center mb-sm">
+                                    <div class="service-icon m-0 mr-sm" style="width: 40px; height: 40px; font-size: 1.25rem; margin-right: 1rem; flex-shrink: 0;"><i class="fas fa-map-marker-alt"></i></div>
+                                    <div>
+                                        <strong>Headquarters</strong><br>
+                                        Ibiaku Ntok Okpo, Ikono LGA, Akwa Ibom State, Nigeria.
+                                    </div>
+                                </li>
+                                <li class="flex align-center mb-sm">
+                                    <div class="service-icon m-0 mr-sm" style="width: 40px; height: 40px; font-size: 1.25rem; margin-right: 1rem; flex-shrink: 0;"><i class="fas fa-phone-alt"></i></div>
+                                    <div>
+                                        <strong>Phone</strong><br>
+                                        +234 800 IKONO LGA, 0800 123 4567
+                                    </div>
+                                </li>
+                                <li class="flex align-center mb-sm">
+                                    <div class="service-icon m-0 mr-sm" style="width: 40px; height: 40px; font-size: 1.25rem; margin-right: 1rem; flex-shrink: 0;"><i class="fas fa-envelope"></i></div>
+                                    <div>
+                                        <strong>Email</strong><br>
+                                        info@ikono.gov.ng, complaints@ikono.gov.ng
+                                    </div>
+                                </li>
+                                <li class="flex align-center">
+                                    <div class="service-icon m-0 mr-sm" style="width: 40px; height: 40px; font-size: 1.25rem; margin-right: 1rem; flex-shrink: 0;"><i class="fas fa-clock"></i></div>
+                                    <div>
+                                        <strong>Office Hours</strong><br>
+                                        Monday - Friday: 8:00 AM - 4:00 PM <br>
+                                        Closed on Public Holidays
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card p-0" style="overflow: hidden;">
+                            <div style="width: 100%; height: 320px; background-color: #ddd; display: flex; align-items: center; justify-content: center; position: relative;">
+                                <!-- Map Dummy using static image from placehold/unsplash -->
+                                <img src="assets/images/6e805163-1be7-46b2-8df7-e10146cb093a.jpg" alt="Map" style="width: 100%; height: 100%; object-fit: cover; filter: brightness(0.9);">
+                                <div style="position: absolute; text-align: center; background: white; padding: 10px 20px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+                                    <h4 class="m-0 text-primary"><i class="fas fa-map-marker-alt text-secondary"></i> Ikono HQ</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer bg-dark">
+        <div class="footer-bottom py-sm" style="background-color: #0d1e3e; padding: 1.5rem 0; text-align: center;">
+            <div class="container">
+                <p class="text-gray m-0" style="color:#aaa;">&copy; 2026 Ikono Local Government Area.</p>
+            </div>
+        </div>
+    </footer>
+    <button id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+</body>
+</html>

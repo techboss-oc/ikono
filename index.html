@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ikono Local Government Area Official Website">
+    <title>Ikono LGA | Unity • Development • Progress</title>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header class="header">
+        <!-- Topbar -->
+        <div class="topbar">
+            <div class="container flex justify-between align-center">
+                <div class="topbar-info flex align-center">
+                    <span><i class="fas fa-phone-alt"></i> +234 800 IKONO LGA</span>
+                    <span><i class="fas fa-envelope"></i> info@ikono.gov.ng</span>
+                </div>
+                <div class="topbar-social flex">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="container flex justify-between align-center">
+                <a href="index.html" class="brand">
+                    <div class="brand-logo">
+                        <i class="fas fa-shield-alt text-secondary"></i>
+                    </div>
+                    <div class="brand-text">
+                        <span class="brand-title">Ikono LGA</span>
+                        <span class="brand-subtitle">Akwa Ibom State</span>
+                    </div>
+                </a>
+                
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <ul class="nav-links flex align-center">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="eservices.html">E-Services</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="transparency.html">Transparency</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-slider">
+                <!-- Slide 1 -->
+                <div class="slide bg-image" style="background-image: url('assets/images/6e805163-1be7-46b2-8df7-e10146cb093a.jpg');">
+                    <div class="hero-overlay"></div>
+                    <div class="container hero-content text-center text-white">
+                        <h1 class="animate-slide-up">Welcome to Ikono Local Government Area</h1>
+                        <p class="hero-subtitle animate-slide-up delay-200">Unity • Development • Progress</p>
+                        <div class="hero-cta animate-slide-up delay-400">
+                            <a href="about.html" class="btn btn-primary btn-lg ripple">Learn More About Us</a>
+                            <a href="eservices.html" class="btn btn-outline btn-lg ripple" style="color: white; border-color: white;">E-Services</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="slide bg-image" style="background-image: url('assets/images/d72cdb16-0fa2-4d52-bebc-8f56cac647e2.jpg');">
+                    <div class="hero-overlay"></div>
+                    <div class="container hero-content text-center text-white">
+                        <h1 class="animate-slide-up">Empowering Our Communities</h1>
+                        <p class="hero-subtitle animate-slide-up delay-200">Infrastructure • Agriculture • Education</p>
+                        <div class="hero-cta animate-slide-up delay-400">
+                            <a href="projects.html" class="btn btn-secondary btn-lg ripple">View Our Projects</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section bg-alt" id="services">
+            <div class="container">
+                <h2 class="section-title reveal">Government Services</h2>
+                <div class="grid grid-cols-4 reveal">
+                    <div class="card text-center service-card">
+                        <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                        <h4>Health Services</h4>
+                        <p class="text-muted">Providing accessible healthcare facilities and programs for all communities.</p>
+                    </div>
+                    <div class="card text-center service-card">
+                        <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h4>Education</h4>
+                        <p class="text-muted">Investing in primary and secondary educational infrastructure and grants.</p>
+                    </div>
+                    <div class="card text-center service-card">
+                        <div class="service-icon"><i class="fas fa-seedling"></i></div>
+                        <h4>Agriculture</h4>
+                        <p class="text-muted">Supporting local farmers with modern tools and agricultural extension services.</p>
+                    </div>
+                    <div class="card text-center service-card">
+                        <div class="service-icon"><i class="fas fa-road"></i></div>
+                        <h4>Public Works</h4>
+                        <p class="text-muted">Maintaining local road networks and public infrastructural development.</p>
+                    </div>
+                </div>
+                <div class="text-center mt-lg reveal">
+                    <a href="services.html" class="btn btn-outline ripple">See All Services <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links / CTA Section -->
+        <section class="section cta-section bg-primary text-white">
+            <div class="container">
+                <div class="grid grid-cols-3 reveal">
+                    <div class="cta-box card text-center">
+                        <div class="cta-icon"><i class="fas fa-file-alt"></i></div>
+                        <h3 class="text-primary">E-Services</h3>
+                        <p class="text-muted">Access government services, pay taxes, and apply for certificates online easily.</p>
+                        <a href="eservices.html" class="btn btn-primary ripple mt-sm">Access Portal</a>
+                    </div>
+                    <div class="cta-box card text-center">
+                        <div class="cta-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                        <h3 class="text-primary">Report an Issue</h3>
+                        <p class="text-muted">Help us improve the community by reporting infrastructural or environmental issues.</p>
+                        <a href="contact.html" class="btn btn-primary ripple mt-sm">Submit Report</a>
+                    </div>
+                    <div class="cta-box card text-center">
+                        <div class="cta-icon"><i class="fas fa-envelope-open-text"></i></div>
+                        <h3 class="text-primary">Stay Updated</h3>
+                        <p class="text-muted">Subscribe to our monthly newsletter for the latest LGA developments and news.</p>
+                        <a href="#newsletter" class="btn btn-secondary ripple mt-sm">Subscribe Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ongoing Projects Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title reveal">Ongoing Projects</h2>
+                <div class="grid grid-cols-3 reveal">
+                    <!-- Project 1 -->
+                    <div class="card project-card p-0">
+                        <div class="img-zoom-container">
+                            <img src="assets/images/55883a99-ee5f-447d-bbb3-cbda24878fdb.jpg" alt="Road Construction" height="240">
+                        </div>
+                        <div class="project-content p-md">
+                            <span class="badge bg-primary">Infrastructure</span>
+                            <h4 class="mt-sm">Ndiya Road Rehabilitation</h4>
+                            <p class="text-muted">Comprehensive repair and asphalt overlay of the 5km Ndiya major access road to improve transportation.</p>
+                            <a href="projects.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Details</a>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="card project-card p-0">
+                        <div class="img-zoom-container">
+                            <img src="assets/images/63fff442-ea0a-4de0-be82-b282fc0cd03d.jpg" alt="School Renovation" height="240">
+                        </div>
+                        <div class="project-content p-md">
+                            <span class="badge bg-secondary text-primary">Education</span>
+                            <h4 class="mt-sm">Govt. Primary School Renovation</h4>
+                            <p class="text-muted">Upgrading block of 6 classrooms with modern facilities in Ward 4, Ikono.</p>
+                            <a href="projects.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Details</a>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="card project-card p-0">
+                        <div class="img-zoom-container">
+                            <img src="assets/images/51362ee8-7f6d-4b35-9ff2-d7fb78db2d24.jpg" alt="Health Center" height="240">
+                        </div>
+                        <div class="project-content p-md">
+                            <span class="badge bg-primary">Healthcare</span>
+                            <h4 class="mt-sm">New Community Health Center</h4>
+                            <p class="text-muted">Construction of a fully equipped primary healthcare center to serve rural residents.</p>
+                            <a href="projects.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-lg reveal">
+                    <a href="projects.html" class="btn btn-primary ripple">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest News & Events -->
+        <section class="section bg-alt">
+            <div class="container">
+                <div class="grid grid-cols-2 reveal gap-xl">
+                    <!-- News -->
+                    <div>
+                        <h2 class="section-title" style="text-align: left;">Latest News</h2>
+                        <div class="news-list">
+                            <div class="news-item flex align-center card mb-sm p-sm">
+                                <div class="news-img" style="width: 100px; height: 100px; overflow: hidden; border-radius: var(--border-radius); flex-shrink: 0;">
+                                    <img src="assets/images/d72cdb16-0fa2-4d52-bebc-8f56cac647e2.jpg" alt="News Image" style="width: 100%; height: 100%; object-fit: cover;">
+                                </div>
+                                <div class="news-text" style="margin-left: 1rem;">
+                                    <span class="text-muted" style="font-size: 0.85rem;"><i class="far fa-calendar-alt"></i> August 12, 2026</span>
+                                    <h4 style="margin-bottom: 0.25rem;">Council Chairman Flags off Agricultural Scheme</h4>
+                                    <a href="news.html" class="text-secondary font-weight-bold">Read More &rarr;</a>
+                                </div>
+                            </div>
+                            <div class="news-item flex align-center card mb-sm p-sm">
+                                <div class="news-img" style="width: 100px; height: 100px; overflow: hidden; border-radius: var(--border-radius); flex-shrink: 0;">
+                                    <img src="assets/images/6e805163-1be7-46b2-8df7-e10146cb093a.jpg" alt="News Image" style="width: 100%; height: 100%; object-fit: cover;">
+                                </div>
+                                <div class="news-text" style="margin-left: 1rem;">
+                                    <span class="text-muted" style="font-size: 0.85rem;"><i class="far fa-calendar-alt"></i> August 05, 2026</span>
+                                    <h4 style="margin-bottom: 0.25rem;">Townhall Meeting Scheduled for Ward 3 Residents</h4>
+                                    <a href="news.html" class="text-secondary font-weight-bold">Read More &rarr;</a>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="news.html" class="btn btn-outline mt-sm">More News <i class="fas fa-angle-right"></i></a>
+                    </div>
+                    
+                    <!-- Events -->
+                    <div>
+                        <h2 class="section-title" style="text-align: left;">Upcoming Events</h2>
+                        <div class="events-list">
+                            <div class="event-item card mb-sm p-sm border-left-primary">
+                                <h4>Annual Cultural Festival</h4>
+                                <div class="flex text-muted mt-xs" style="gap: 1rem; font-size: 0.9rem;">
+                                    <span><i class="far fa-calendar"></i> Oct 10 - 12, 2026</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> LGA Headquarters Field</span>
+                                </div>
+                                <p class="mt-xs">Celebrating the rich heritage of Ikono people with dances, art, and local cuisine.</p>
+                            </div>
+                            <div class="event-item card mb-sm p-sm border-left-secondary">
+                                <h4>Youth Empowerment Summit</h4>
+                                <div class="flex text-muted mt-xs" style="gap: 1rem; font-size: 0.9rem;">
+                                    <span><i class="far fa-calendar"></i> Nov 05, 2026</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Civic Center</span>
+                                </div>
+                                <p class="mt-xs">Skill acquisition program and grant distribution for young entrepreneurs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="container section pb-0">
+            <div class="grid grid-cols-4 gap-xl">
+                <!-- Branding & About -->
+                <div class="footer-widget">
+                    <div class="brand mb-sm">
+                        <div class="brand-text text-white">
+                            <span class="brand-title" style="color:white;">Ikono LGA</span>
+                        </div>
+                    </div>
+                    <p class="text-gray" style="color:#aaa;">Dedicated to fostering sustainable development, transparency, and progress across all communities within the local government area.</p>
+                    <div class="footer-social mt-md">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-widget">
+                    <h4 class="text-secondary mb-sm">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Ikono</a></li>
+                        <li><a href="services.html">Departments</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="eservices.html">Tax Portal</a></li>
+                        <li><a href="culture.html">Culture & Tourism</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-widget">
+                    <h4 class="text-secondary mb-sm">Contact Us</h4>
+                    <ul class="footer-contact text-gray" style="color:#aaa;">
+                        <li class="mb-xs"><i class="fas fa-map-marker-alt text-secondary mr-xs" style="margin-right:8px;"></i> LGA Headquarters, Ibiaku Ntok Okpo, Akwa Ibom State</li>
+                        <li class="mb-xs"><i class="fas fa-phone text-secondary mr-xs" style="margin-right:8px;"></i> +234 800 IKONO LGA</li>
+                        <li class="mb-xs"><i class="fas fa-envelope text-secondary mr-xs" style="margin-right:8px;"></i> info@ikono.gov.ng</li>
+                        <li><i class="fas fa-clock text-secondary mr-xs" style="margin-right:8px;"></i> Mon - Fri: 8:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                
+                <!-- Map Placeholder -->
+                <div class="footer-widget">
+                    <h4 class="text-secondary mb-sm">Location Map</h4>
+                    <div class="map-placeholder" style="width: 100%; height: 180px; background-color: #222; border-radius: 8px; display:flex; align-items:center; justify-content:center; color:#555;">
+                        <i class="fas fa-map text-muted" style="font-size: 2rem;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom mt-xl py-sm" style="background-color: #0d1e3e; padding: 1.5rem 0; text-align: center; margin-top: 3rem;">
+            <div class="container">
+                <p class="text-gray m-0" style="color:#aaa;">&copy; 2026 Ikono Local Government Area. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/slider.js"></script>
+</body>
+</html>
